@@ -7,11 +7,11 @@
 - ⚡ Fun facts: I love Coding, Guns, ColdShowers. I use Fedora mainly btw, alongside arch for experimentation,and windows for Games that use (kernel level AC). My first Distro was Debian. My first language was C (first doesnt mean i was good at it, i just like to torture my self). I grew up on YT tutorials. Daily habits: Duolingo, W3Schools, Github.
 
 ### Skills(/5s):
-  - C#.......................11000
-  - GDScript.................11000
-  - Godot Engine.............11100
-  - Unity Engine.............11000
-  - HTML/CSS.................10000
+  - Csharp___________________11000
+  - GDScript_________________11000
+  - Godot Engine_____________11100
+  - Unity Engine_____________11000
+  - HTML/CSS_________________10000
 
 ### Some Projects:
   - Farmaxing 🚜 
